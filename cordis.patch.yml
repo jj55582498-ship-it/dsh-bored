@@ -1,0 +1,11 @@
+# 无聊模式：宿主钩子按 session.header.agentPreset === 'bored' 认会话。
+- insert:
+    - id: dsh-bored
+      name: dsh-bored
+      config:
+        # 只认这个 preset 的会话
+        agentPreset: bored
+        # 空闲多久之后，AI 幽幽来一句（默认 20 分钟）
+        idleMs: 1200000
+        # 多久检查一次空闲
+        scanMs: 30000
