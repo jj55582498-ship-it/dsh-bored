@@ -7,7 +7,6 @@
   "main": "./index.js",
   "exports": {
     ".": "./index.js",
-    "./icon": "./icon.svg",
     "./package.json": "./package.json"
   },
   "files": [
@@ -17,8 +16,7 @@
     "assets",
     "locale",
     "README.md",
-    "LICENSE",
-    "icon.svg"
+    "LICENSE"
   ],
   "dsh": {
     "bundle": {
